@@ -96,8 +96,8 @@
         },
         {
             "title": "        CORRUPTING INFLUENCE",
-            "general": "",
-            "unit": "Noise Marine/Cruiser: Force your opponent to lose 1 [S]. *newpara* Your opponent must choose and give you a card from his hand. Play it. You may resolve its general abilities. If it provides no shield icons, your opponent must discard 1 card from his hand at random."
+            "general": "Your opponent loses 1 [S].",
+            "unit": "Noise Marine/Cruiser: Your opponent must choose and give you a card from his hand. Play it. You may resolve its general abilities. If it provides no shield icons, your opponent must discard 1 card from his hand at random."
         },
         {
             "title": "        ACOUSTIC BARRAGE",
