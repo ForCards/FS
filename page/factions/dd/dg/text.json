@@ -10,7 +10,7 @@
         },
         {
             "title": "GRANDFATHER'S GIFTS",
-            "general": "Before resolving this order, rally a unit in the active system.."
+            "general": "Before resolving this order, rally a unit in the active system."
         },
         {
             "title": "PLAGUE HOST",
@@ -59,7 +59,7 @@
         },
         {
             "title": "VIRULENT OUTBREAK",
-            "general": "Rout all units on a world containing one of your objectives.",
+            "general": "Rout a unit on a world containing one of your objectives.",
             "type": "TACTIC"
         }
     ],
@@ -87,7 +87,7 @@
         },
         {
             "title": "  PUTRESCENT VITALITY",
-            "general": "",
+            "general": "Gain 1 (S).",
             "unit": "Poxwalker/Plague Marine/Pestilaan: Convert any [D] to [S] until you have more [S] than [D] of any other type."
         },
         {
@@ -102,7 +102,7 @@
         },
         {
             "title": "  REVOLTING RESILIENCE",
-            "general": "Gain 1 (S) for every shield icon on your cards in play, to a maximum of 3 (S).",
+            "general": "Gain 1 [S]. Gain 1 (S) for every shield icon on your cards in play, to a maximum of 3 (S).",
             "unit": "Plague Marine/Blight-hauler/Pestilaan: If you have 3 (S), convert up to 2 [S] to [M]."
         },
         {
