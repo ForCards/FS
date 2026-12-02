@@ -117,7 +117,7 @@
         },
         {
             "title": "  IN DEATH'S SHADOW",
-            "general": "Your opponent cannot rally units or gain [M] during this execution round.",
+            "general": "Your opponent cannot rally units, gain [M] or convert [D] to [M] during this execution round.",
             "unit": "Blight-hauler/The Great Unclean One/Executor: If you have 2 or more routed units, your opponent chooses and destroys a routed unit. Gain (B) equal to the highest morale value among routed enemy units."
         },
         {
