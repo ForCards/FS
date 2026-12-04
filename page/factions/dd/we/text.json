@@ -1,24 +1,24 @@
 {
     "ordersText": [
         {
-            "title": "BLOOD FOR THE BLOOD GOD",
+            "title": "MARK OF KHORNE",
             "general": "During the preparation step of a combat you start with this order, you may draw 2 additional cards, then discard 2 cards. *newline* LIMIT ONCE PER ROUND."
         },
         {
             "title": "BUTCHER'S NAILS",
-            "general": "While resolving this order you may choose to reroll of your [S] and [M] to gain 1 [B] at the the start of a Combat. *newline* LIMIT ONCE PER ROUND."
+            "general": "While resolving this order you may choose to reroll of your [S] and [M] to gain 1 [B] at the the start of a combat. *newline* LIMIT ONCE PER ROUND."
         },
         {
             "title": "EATERS OF WORLDS",
-            "general": "After taking control of an enemy city as a result of this Advance order you may destroy that city to purchase either 1 Combat upgrade or 1 Order upgrade, reducing its cost by 4 and ignoring Command level restrictions."
+            "general": "After taking control of an enemy city as a result of this Advance order, you may destroy that city to purchase either 1 Combat upgrade or 1 Order upgrade, reducing its cost by 4 and ignoring Command level restrictions."
         },
         {
-            "title": "MARK OF KHORNE",
-            "general": "If this Advance order results in a combat, place an order token from your play area on top of your event deck."
+            "title": "BLOOD FOR THE BLOOD GOD",
+            "general": "The first time an enemy unit is destroyed during a combat initiated by this order, gain 1 materiel."
         },
         {
             "title": "RAIN HELLFIRE",
-            "general": "Enemy bastions do not prevent this orbital strike. *newline* During this orbital strike you may spend 2 [D] to deal 2 additional damage for every [M] you have. *newline* LIMIT ONCE PER ROUND."
+            "general": "Enemy bastions do not prevent this orbital strike. *newline* During this orbital strike, gain 1 [D], and you may spend 2 [D] to deal 2 additional damage for every [M] you have. *newline* LIMIT ONCE PER ROUND."
         }
     ],
     "eventsText": [
